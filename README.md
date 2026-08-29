@@ -1,1 +1,3 @@
-# 2026-09-KIT-COC-ST-062
+Title: A Novel Microarchitecture-Level Defence Mechanism Against Transient Execution and Side-Channel Attacks
+
+Domain: Microarchitecture design,gem5 stimulator,Defence Mechanism
